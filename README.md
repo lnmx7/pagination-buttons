@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/pagination-buttons)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Pagination` `Buttons` `Embeds` `Bot` `Code`
+`Discord` `discord.js` `Pagination` `Buttons` `Embeds` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `pages.js` file inside the `commands` folder
