@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/pagination-buttons)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Pagination` `Buttons` `Embeds` `Bot` `Code`
 
 ## 🚀 Setup
