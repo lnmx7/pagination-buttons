@@ -2,7 +2,7 @@
 
 > A /pages command that shows long content in pages with Previous and Next buttons, disables the buttons after two minutes and lets only the command author navigate. Use it for lists, help and leaderboards.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/pagination-buttons)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/pagination-buttons)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Pagination` `Buttons` `Embeds` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`pages.js`](pages.js).
 أمر /pages يعرض محتوى طويل على صفحات مع زري السابق والتالي، ويقفل الأزرار تلقائياً بعد دقيقتين، ولا يسمح إلا لصاحب الأمر بالتنقل. تستخدمه للقوائم والمساعدة والمتصدرين.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/pagination-buttons/releases)
